@@ -1,0 +1,2 @@
+## Een snapshot maken van een VMWare-VM
+Om verder onderzoek en herstelopties mogelijk te maken, levert het maken van een VM-snapshot zowel een geheugenimage als een volledige schijfimage op. Zo blijft de toestand van de geïnfecteerde machine bewaard voor verdere analyse, terwijl een rollback naar een back-up nog steeds mogelijk is als herstel nodig is. In deze handleiding laten we zien hoe u een snapshot maakt via zowel de GUI als de command line, en geven we aan welke bestanden u in een incident response-scenario moet uploaden.

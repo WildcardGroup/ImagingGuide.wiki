@@ -1,0 +1,12 @@
+## VMWare-bestanden
+Ook een op VMware gebaseerde virtuele machine bestaat uit meerdere bestanden, die zijn opgeslagen op een datastore: een opslaglocatie die toegankelijk is voor de ESXi-host of vCenter Server. Deze bestanden werken samen om de virtuele machine te creëren en te laten draaien:
+1.	Virtual Machine Configuration-bestand (.vmx): dit bestand bevat de configuratie-instellingen van de virtuele machine, zoals de configuratie van de virtuele hardware, het type gastbesturingssysteem en de naam van de virtuele machine.
+2.	Virtual Disk-bestand (.vmdk): dit bestand bevat de virtuele harde schijf van de virtuele machine. Het slaat het besturingssysteem, de applicaties en de gebruikersdata op die op de virtuele machine zijn geïnstalleerd. Het virtuele schijfbestand kan in verschillende formaten worden opgeslagen, zoals thin provisioned of thick provisioned.
+3.	Snapshot-bestand (.vmsd, .vmsn): een snapshot is een momentopname van de toestand van de virtuele machine. Wanneer een snapshot wordt gemaakt, wordt een snapshot-bestand aangemaakt om de wijzigingen op te slaan die sindsdien in de virtuele machine worden aangebracht. Het .vmsd-bestand slaat informatie over snapshots op, terwijl het .vmsn-bestand de toestand van de virtuele machine opslaat op het moment dat de snapshot werd gemaakt.
+4.	Redo log-bestand (.vmdk of .vswp): dit bestand wordt aangemaakt wanneer een virtuele machine vanaf een snapshot draait. Het wordt gebruikt om wijzigingen aan de schijven van de virtuele machine op te slaan die niet rechtstreeks naar het oorspronkelijke schijfbestand worden geschreven.
+5.	Logbestand (.log): dit bestand bevat informatie over de werking van de virtuele machine, waaronder gebeurtenissen, fouten en waarschuwingen.
+
+![VMWare-bestanden](https://raw.githubusercontent.com/WildcardGroup/ImagingGuide/refs/heads/main/Resources/Images/VMWare_Files.png)
+
+
+Al deze bestanden werken samen om de virtuele machine te creëren en te laten draaien. Het configuratiebestand bevat de instellingen voor de virtuele hardware en het besturingssysteem, terwijl het virtuele schijfbestand het besturingssysteem, de applicaties en de gebruikersdata opslaat. Met snapshots kunt u een momentopname van de toestand van de virtuele machine vastleggen, terwijl het redo log-bestand wijzigingen aan de schijven opslaat wanneer de machine vanaf een snapshot draait. Het logbestand ten slotte bevat informatie over de werking van de virtuele machine.

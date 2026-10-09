@@ -1,0 +1,9 @@
+## Hyper-V files
+A Hyper-V virtual machine is made up of several files that can be found on the virtualization host. These are: 
+1.	Virtual Hard Disk (VHD or VHDX) file: This file contains the operating system, applications, and user data that are installed on the virtual machine. It is essentially the virtual equivalent of a physical hard drive.
+2.	Virtual Machine Configuration (VMCX) file: This file contains the configuration settings of the virtual machine, such as the number of processors, the amount of memory, the network configuration, and the location of the VHD or VHDX file.
+3.	Virtual Machine State (VMRS) file: This file contains the current state of the virtual machine, including the contents of memory and the status of devices. When you create a snapshot of a virtual machine, a VMRS file is also created to capture the state of the virtual machine at that point in time.
+4.	Checkpoint (AVHDX) files: These files are created when you take a snapshot of a virtual machine. They contain the changes made to the virtual machine since the snapshot was taken. When you revert to a snapshot, the checkpoint files are used to restore the virtual machine to the state it was in when the snapshot was taken.
+5.	Saved State (BIN) file: This file contains the state of the virtual machine when it is saved or shut down. It is used to resume the virtual machine from its last state when it is started again.
+
+All these files work together to create and run the virtual machine. The VHD or VHDX file contains the operating system and data, while the VMCX file contains the configuration settings of the virtual machine. The VMRS file captures the current state of the virtual machine, while the checkpoint files allow you to revert to a previous state. The saved state file allows you to resume the virtual machine from its last state when it is started again.

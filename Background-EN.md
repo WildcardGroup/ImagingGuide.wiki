@@ -1,0 +1,8 @@
+## Background of this guide
+When dealing with any type of incident, the collection of evidence is a crucial step in the investigative process. In this guide, we aim to provide readers with an understanding of the necessary materials and software required for incident response, as well as initial guidance on how to effectively collect evidence across different systems, under varying conditions and for different types of evidence.
+
+It is important to note that the process of evidence collection may differ depending on the specific incident being investigated. Nevertheless, this guide is designed to provide a general framework that can be adapted to suit different scenarios. We will discuss how to prepare for an incident, including the necessary equipment and software needed to collect and preserve digital evidence.
+
+We will also provide guidance on how to effectively collect evidence on different types of systems, including Windows, Linux, and Mac operating systems, as well as mobile devices . We will cover both the topics of volatile data and file system data.
+
+Our aim is to equip readers with the knowledge and tools needed to effectively collect digital evidence during an incident response. By following the guidelines outlined in this guide, investigators will be better prepared to respond to incidents, and to collect and preserve evidence that may be crucial to the resolution of the incident.

@@ -1,0 +1,2 @@
+## Creating a snapshot from Hyper-V
+To enable further investigation and recovery options, creating a VM snapshot generates both a memory image and a full disk image. This preserves the state of the infected machine, allowing for further analysis, while still permitting a rollback to a backup in case of recovery needs. In this guide, we will demonstrate how to create a snapshot both through the GUI and the command line, and we will also provide guidance on which files to upload in an incident response scenario.
